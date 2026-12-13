@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" class="nojs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tickets: Kade Museum, Antwerp</title>
+<link rel="canonical" href="https://souwerop-lab.github.io/kade/tickets.html">
+<meta name="description" content="Book timed entry to Kade: choose a date, a time and your tickets. Adult €16, concession €10, under 19 free. Demo booking, no payment is taken.">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/instrument-sans-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/GeistMono-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=mxm6wabw">
+
+<script>document.documentElement.className="js"+(/[?&]static/.test(location.search)?" static":"")</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap bar__in">
+<a class="bar__logo" href="index.html" aria-label="Kade, home"><svg class="" viewBox="0 0 1054 100" role="img" aria-label="Kade" fill="currentColor"><g transform="translate(0,0)"><polygon points="0,0 14,0 14,100 0,100"/><polygon points="14,50 47,50 214,0 181,0"/><polygon points="14,50 47,50 214,100 181,100"/></g><g transform="translate(280,0)"><polygon points="0,100 33,100 124,0 91,0"/><polygon points="214,100 181,100 90,0 123,0"/><polygon points="58,66 156,66 156,79 58,79"/></g><g transform="translate(560,0)"><polygon points="0,0 14,0 14,100 0,100"/><polygon points="14,0 150,0 150,14 14,14"/><polygon points="14,86 150,86 150,100 14,100"/><polygon points="150,0 178,0 214,36 214,64 178,100 150,100 150,86 172,86 200,58 200,42 172,14 150,14"/></g><g transform="translate(840,0)"><polygon points="0,0 14,0 14,100 0,100"/><polygon points="14,0 214,0 214,14 14,14"/><polygon points="14,43 180,43 180,57 14,57"/><polygon points="14,86 214,86 214,100 14,100"/></g></svg></a>
+<nav aria-label="Main"><a href="exhibitions.html">Exhibitions</a><a href="collection.html">Collection</a><a href="visit.html">Visit</a><a href="events.html">Events</a><a href="membership.html">Membership</a><a href="about.html">About</a><a class="btn" href="tickets.html">Tickets</a></nav>
+<button class="burger inner" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i></button></div></header><div class="menu" id="menu" role="dialog" aria-label="Menu" aria-modal="true"><button class="menu__close" type="button" aria-label="Close menu"><i></i><i></i></button><ul><li><a href="exhibitions.html">Exhibitions<span>01</span></a></li><li><a href="collection.html">Collection<span>02</span></a></li><li><a href="visit.html">Visit<span>03</span></a></li><li><a href="events.html">Events<span>04</span></a></li><li><a href="membership.html">Membership<span>05</span></a></li><li><a href="about.html">About<span>06</span></a></li><li><a href="tickets.html">Tickets<span>07</span></a></li></ul>
+<p class="menu__foot">Open Tuesday to Sunday, 10:00–⁠18:00 (Thursday until 21:00).<br>14 Pakhuis Quay, 2030 Antwerp</p></div>
+<main id="main">
+<section class="ph"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Kade</a><span>/</span><span>Tickets</span></nav>
+<p class="lab">Book</p><h1>Tickets</h1><p class="ph__d">Choose a day, a time and your tickets. Entry is by timed slot; the museum stays open after your slot ends.</p></section>
+<ol class="steps" id="steps" aria-label="Booking steps"><li class="on"><b>1</b>Date</li><li><b>2</b>Time</li><li><b>3</b>Tickets</li><li><b>4</b>Your details</li></ol>
+<div class="tk" id="tk"><div>
+<noscript><p>Booking needs JavaScript in this demo. You can also call +32 3 555 01 40.</p></noscript>
+<section id="s1" aria-labelledby="h1a"><h2 id="h1a">Choose a date</h2><p class="tk__sub">Open Tuesday to Sunday. Closed on Mondays, 25 December and 1 January.</p><div class="cal" id="cal"></div></section>
+<section id="s2" hidden aria-labelledby="h2a"><h2 id="h2a">Choose a time</h2><p class="tk__sub" id="s2sub"></p><div class="slots" id="slots"></div></section>
+<section id="s3" hidden aria-labelledby="h3a"><h2 id="h3a">Choose tickets</h2><p class="tk__sub">Up to 10 tickets per booking. Under-19 tickets need at least one adult, concession or family ticket.</p>
+<ul class="tt" id="tt"><li data-id="adult"><div><strong>Adult</strong><small>Ages 19 and over</small></div><div style="display:flex;align-items:center;gap:20px"><span class="tt__p">€16</span><div class="qty" role="group" aria-label="Adult tickets"><button type="button" data-d="-1" aria-label="Remove one Adult ticket" disabled>−</button><output aria-live="polite">0</output><button type="button" data-d="1" aria-label="Add one Adult ticket">+</button></div></div></li><li data-id="concession"><div><strong>Concession</strong><small>Students and ages 65 and over, with ID</small></div><div style="display:flex;align-items:center;gap:20px"><span class="tt__p">€10</span><div class="qty" role="group" aria-label="Concession tickets"><button type="button" data-d="-1" aria-label="Remove one Concession ticket" disabled>−</button><output aria-live="polite">0</output><button type="button" data-d="1" aria-label="Add one Concession ticket">+</button></div></div></li><li data-id="under19"><div><strong>Under 19</strong><small>Free, with a booked slot</small></div><div style="display:flex;align-items:center;gap:20px"><span class="tt__p">Free</span><div class="qty" role="group" aria-label="Under 19 tickets"><button type="button" data-d="-1" aria-label="Remove one Under 19 ticket" disabled>−</button><output aria-live="polite">0</output><button type="button" data-d="1" aria-label="Add one Under 19 ticket">+</button></div></div></li><li data-id="family"><div><strong>Family</strong><small>Two adults and up to three under 19. Saves €4</small></div><div style="display:flex;align-items:center;gap:20px"><span class="tt__p">€28</span><div class="qty" role="group" aria-label="Family tickets"><button type="button" data-d="-1" aria-label="Remove one Family ticket" disabled>−</button><output aria-live="polite">0</output><button type="button" data-d="1" aria-label="Add one Family ticket">+</button></div></div></li></ul>
+<p class="fld err" id="e3" style="margin-top:12px" hidden><span class="em" style="display:block"></span></p></section>
+<section id="s4" hidden aria-labelledby="h4a"><h2 id="h4a">Your details</h2><p class="tk__sub">We send the tickets to this address. This is a demo: no email is sent and no payment is taken.</p>
+<form class="f" id="tkform" novalidate>
+<div class="fld"><label for="tn">Full name</label><input id="tn" name="name" maxlength="80" autocomplete="name" required><span class="em"></span></div>
+<div class="fld"><label for="te">Email</label><input id="te" name="email" type="email" autocomplete="email" inputmode="email" required><span class="em"></span></div>
+<div class="fld"><label for="tp">Phone (optional)</label><input id="tp" name="phone" type="tel" autocomplete="tel" inputmode="tel"><span class="em"></span></div>
+<label class="chk" id="tc"><input type="checkbox" name="terms" required><span>I agree to the <a href="privacy.html">privacy notice</a> and the visiting terms.</span></label>
+<span class="em" style="display:none;color:#b0121e;font-size:13px" id="tce">Please tick the box to continue.</span>
+<div class="nav2"><button class="btn" type="submit">Confirm booking</button><button class="link" type="button" data-back>Back</button></div></form></section>
+<section id="s5" hidden class="done" aria-labelledby="h5a" tabindex="-1"><h2 id="h5a">Booking confirmed</h2><p id="s5t"></p><p class="done__ref" id="ref"></p><p class="note">Demo project: this is not a real booking and no payment was taken.</p>
+<div class="nav2"><a class="btn" href="#" id="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Add to calendar</a><button class="link" type="button" id="again">Make another booking</button></div></section>
+<div class="nav2" id="nav1"><button class="btn" type="button" id="next" disabled>Continue</button><button class="link" type="button" id="back" hidden>Back</button></div>
+</div>
+<aside><div class="sum" id="sum"><h3>Your visit</h3><dl><div><dt>Date</dt><dd id="sd">Not chosen</dd></div><div><dt>Time</dt><dd id="st">Not chosen</dd></div><div><dt>Tickets</dt><dd id="sq">None</dd></div></dl><p class="sum__t"><span>Total</span><span id="stot">€0</span></p></div>
+<p class="note">Thursday evening, 18:00–⁠21:00, is half price for everyone. Members enter free: <a href="membership.html">join here</a>.</p></aside></div>
+<div class="tkbar" id="tkbar"><span>Total<b id="btot">€0</b></span><button class="btn" type="button" id="bnext" disabled>Continue</button></div>
+</main>
+<footer class="foot"><div class="foot__g">
+<div><svg class="foot__logo" viewBox="0 0 1054 100" aria-hidden="true" fill="currentColor"><g transform="translate(0,0)"><polygon points="0,0 14,0 14,100 0,100"/><polygon points="14,50 47,50 214,0 181,0"/><polygon points="14,50 47,50 214,100 181,100"/></g><g transform="translate(280,0)"><polygon points="0,100 33,100 124,0 91,0"/><polygon points="214,100 181,100 90,0 123,0"/><polygon points="58,66 156,66 156,79 58,79"/></g><g transform="translate(560,0)"><polygon points="0,0 14,0 14,100 0,100"/><polygon points="14,0 150,0 150,14 14,14"/><polygon points="14,86 150,86 150,100 14,100"/><polygon points="150,0 178,0 214,36 214,64 178,100 150,100 150,86 172,86 200,58 200,42 172,14 150,14"/></g><g transform="translate(840,0)"><polygon points="0,0 14,0 14,100 0,100"/><polygon points="14,0 214,0 214,14 14,14"/><polygon points="14,43 180,43 180,57 14,57"/><polygon points="14,86 214,86 214,100 14,100"/></g></svg>
+<address>Kade Museum of Contemporary Art & Design<br>14 Pakhuis Quay<br>2030 Antwerp<br>Belgium</address></div>
+<div><h3>Museum</h3><ul><li><a href="exhibitions.html">Exhibitions</a></li><li><a href="collection.html">Collection</a></li><li><a href="events.html">Events</a></li><li><a href="about.html">About</a></li></ul></div>
+<div><h3>Plan</h3><ul><li><a href="tickets.html">Tickets</a></li><li><a href="visit.html">Opening hours</a></li><li><a href="visit.html#access">Accessibility</a></li><li><a href="membership.html">Membership</a></li></ul></div>
+<div><h3>Contact</h3><ul><li><a href="mailto:visit@kade.example">visit@kade.example</a></li><li><a href="tel:+3235550140">+32 3 555 01 40</a></li><li><a href="privacy.html">Privacy</a></li></ul></div></div>
+<div class="foot__b"><span>Demo project. The museum and the artists are fictional.</span><span>© 2027 Kade</span></div></footer>
+<script src="assets/data.js?v=mxm6wabw"></script>
+<script src="assets/site.js?v=mxm6wabw" defer></script>
+</body></html>

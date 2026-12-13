@@ -1,0 +1,62 @@
+# Kade
+
+> Three exhibitions, a collection of 2,400 works and timed tickets from €16 at Kade, a museum of contemporary art and design on the Antwerp quays. Demo project: the museum is fictional.
+
+## About
+
+Fictional museum of contemporary art and design in Antwerp, built as a portfolio demo.
+
+- Location: 14 Pakhuis Quay, Antwerp, 2030, BE
+- Price range: €0–€16
+
+## Services and prices
+
+- Adult ticket: Timed entry to all exhibitions and the collection, ages 19 and over. — 16 EUR
+- Concession ticket: Students and ages 65 and over, with ID. — 10 EUR
+- Family ticket: Two adults and up to three under 19. — 38 EUR
+- Member (annual): Unlimited entry for one adult and one guest, preview days and free talks. — 85 EUR
+
+## Contact
+
+- Email: visit@kade.example
+- Phone: +32 3 555 01 40
+- Address: 14 Pakhuis Quay, Antwerp, 2030, BE
+
+## Pages
+
+- [Home](https://souwerop-lab.github.io/kade/): Kade: Museum of Contemporary Art & Design, Antwerp
+- [About: Kade Museum, Antwerp](https://souwerop-lab.github.io/kade/about.html)
+- [Collection: Kade Museum, Antwerp](https://souwerop-lab.github.io/kade/collection.html)
+- [Events and programmes: Kade Museum, Antwerp](https://souwerop-lab.github.io/kade/events.html)
+- [Exhibitions: Kade Museum, Antwerp](https://souwerop-lab.github.io/kade/exhibitions.html)
+- [The Chair Is Not Neutral: Design at Kade, Antwerp](https://souwerop-lab.github.io/kade/exhibitions/chair.html)
+- [Colour Fields in Concrete: Painting at Kade, Antwerp](https://souwerop-lab.github.io/kade/exhibitions/concrete-colour.html)
+- [Harbour Ledger: Archive at Kade, Antwerp](https://souwerop-lab.github.io/kade/exhibitions/harbour-ledger.html)
+- [Heavy Light: Sculpture at Kade, Antwerp](https://souwerop-lab.github.io/kade/exhibitions/heavy-light.html)
+- [Quiet Furniture: Design at Kade, Antwerp](https://souwerop-lab.github.io/kade/exhibitions/quiet-furniture.html)
+- [Salt Index: Photography at Kade, Antwerp](https://souwerop-lab.github.io/kade/exhibitions/salt-index.html)
+- [Soft Machines: Textile at Kade, Antwerp](https://souwerop-lab.github.io/kade/exhibitions/soft-machines.html)
+- [Membership: Kade Museum, Antwerp](https://souwerop-lab.github.io/kade/membership.html)
+- [Privacy notice: Kade Museum](https://souwerop-lab.github.io/kade/privacy.html)
+- [Tickets: Kade Museum, Antwerp](https://souwerop-lab.github.io/kade/tickets.html)
+- [Plan your visit: Kade Museum, Antwerp](https://souwerop-lab.github.io/kade/visit.html)
+- [Slab Study No. 4, Ilse Brandt, 2019: Kade collection](https://souwerop-lab.github.io/kade/works/w01.html)
+- [Lounge Chair Model 7, Nils Hamar, 1968: Kade collection](https://souwerop-lab.github.io/kade/works/w02.html)
+- [Red Line (Grey on White), Ruth Anselm, 1994: Kade collection](https://souwerop-lab.github.io/kade/works/w03.html)
+- [Wall Piece (Wool, Red Thread), Mei Okonkwo-Reyes, 2016: Kade collection](https://souwerop-lab.github.io/kade/works/w04.html)
+- [Standing Light, Jonas Pelletier, 2008: Kade collection](https://souwerop-lab.github.io/kade/works/w05.html)
+- [Three-Legged Stool, Uneven, Hendrik Soler, 2021: Kade collection](https://souwerop-lab.github.io/kade/works/w06.html)
+- [Quay Crane, Dusk, Kofi Lindqvist, 1983: Kade collection](https://souwerop-lab.github.io/kade/works/w07.html)
+- [Circles, Overlapping, Aino Valdés, 2012: Kade collection](https://souwerop-lab.github.io/kade/works/w08.html)
+- [Folded Forms (Set of Nine), Mei Okonkwo-Reyes, 2020: Kade collection](https://souwerop-lab.github.io/kade/works/w09.html)
+- [Offset Squares, Ruth Anselm, 1976: Kade collection](https://souwerop-lab.github.io/kade/works/w10.html)
+- [Shelf With Nothing On It, Nils Hamar, 2004: Kade collection](https://souwerop-lab.github.io/kade/works/w11.html)
+- [Pool, Empty (No. 3), Aino Valdés, 2018: Kade collection](https://souwerop-lab.github.io/kade/works/w12.html)
+
+## FAQ
+
+- Do I need to book a time slot? Yes. Entry is by timed slot so the halls stay quiet. Walk-in tickets are sold at the desk if a slot has room.
+- Who gets in free? Anyone under 19, with a booked slot. Members enter free with their card.
+- Is the museum accessible? Yes. All floors are step-free with two lifts. Wheelchairs and folding stools are free to borrow at the desk.
+- What are the opening hours? Tuesday to Sunday, 10:00–18:00. Thursday until 21:00, Saturday until 19:00. Closed on Mondays.
+- Can I take photographs? Yes, without flash or tripods, for personal use.
